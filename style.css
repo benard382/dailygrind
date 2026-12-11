@@ -7,19 +7,17 @@
 
 body {
   font-family: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
-  background-color: #faf7f2;   /* warm off-white */
-  color: #2e241e;              /* deep coffee brown */
+  background-color: #faf7f2;
+  color: #2e241e;
   line-height: 1.6;
 }
 
-/* container for consistent max-width and centering */
 .container {
   max-width: 1100px;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
 
-/* headings */
 h1, h2, h3 {
   font-weight: 500;
   letter-spacing: -0.02em;
@@ -29,11 +27,10 @@ h1, h2, h3 {
 h2 {
   font-size: 2rem;
   margin-bottom: 1.5rem;
-  border-left: 5px solid #b48b6b;  /* soft coffee accent */
+  border-left: 5px solid #b48b6b;
   padding-left: 1rem;
 }
 
-/* links & buttons */
 a {
   text-decoration: none;
   color: inherit;
@@ -41,7 +38,7 @@ a {
 
 .btn {
   display: inline-block;
-  background-color: #6f4e37;     /* coffee brown */
+  background-color: #6f4e37;
   color: white;
   padding: 0.7rem 1.8rem;
   border-radius: 30px;
@@ -96,6 +93,22 @@ nav a {
 
 nav a:hover {
   border-bottom-color: #b48b6b;
+}
+
+/* ---------- mobile menu toggle ---------- */
+.menu-toggle {
+  display: none;
+  background: #f3ede7;
+  border: 1px solid #d9cbbc;
+  color: #4b3621;
+  font-size: 1.6rem;
+  padding: 0.2rem 0.8rem;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.menu-toggle:hover {
+  background: #e7ddd2;
 }
 
 /* ---------- hero ---------- */
@@ -240,6 +253,28 @@ nav a:hover {
   margin-bottom: 0;
 }
 
+/* ---------- open/closed status ---------- */
+.status-badge {
+  display: inline-block;
+  padding: 0.5rem 1.2rem;
+  border-radius: 40px;
+  font-weight: 500;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.status-badge.open {
+  background: #e3f2e1;
+  color: #2d6a2d;
+  border: 1px solid #b8d9b4;
+}
+
+.status-badge.closed {
+  background: #fbe4e3;
+  color: #a13a35;
+  border: 1px solid #e8beba;
+}
+
 /* ---------- footer ---------- */
 footer {
   background-color: #2e241e;
@@ -254,7 +289,7 @@ footer p {
   opacity: 0.8;
 }
 
-/* ---------- simple responsive tweaks ---------- */
+/* ---------- responsive ---------- */
 @media (max-width: 700px) {
   .header-flex {
     flex-direction: column;
@@ -262,10 +297,26 @@ footer p {
     align-items: center;
   }
 
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  nav.nav-open {
+    max-height: 300px;
+  }
+
   nav ul {
-    gap: 1.2rem;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.5rem 0 1rem;
+    align-items: center;
   }
 
   .hero h2 {
@@ -295,5 +346,15 @@ footer p {
   .contact-info {
     font-size: 1rem;
     padding: 1.5rem;
+  }
+}
+
+@media (min-width: 701px) {
+  nav {
+    max-height: none !important;
+    overflow: visible;
+  }
+  .menu-toggle {
+    display: none;
   }
 }
