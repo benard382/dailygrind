@@ -4,16 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Daily Grind · simple coffee</title>
-  <!-- CSS file linked (different file) -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- header / navigation -->
   <header>
     <div class="container header-flex">
       <div class="logo">
         <h1>☕ The Daily Grind</h1>
       </div>
+      <button class="menu-toggle" aria-label="Toggle navigation menu">☰</button>
       <nav>
         <ul>
           <li><a href="#home">Home</a></li>
@@ -25,9 +24,7 @@
     </div>
   </header>
 
-  <!-- main content -->
   <main>
-    <!-- hero section -->
     <section id="home" class="hero">
       <div class="container">
         <h2>Fresh coffee, good vibes</h2>
@@ -36,30 +33,25 @@
       </div>
     </section>
 
-    <!-- menu section (simple cards) -->
     <section id="menu" class="menu-section">
       <div class="container">
         <h2>Our simple menu</h2>
         <div class="menu-grid">
-          <!-- item 1 -->
           <div class="menu-item">
             <h3>Espresso</h3>
             <p class="price">$2.50</p>
             <p>Rich, bold, and straight to the point.</p>
           </div>
-          <!-- item 2 -->
           <div class="menu-item">
             <h3>Cappuccino</h3>
             <p class="price">$3.75</p>
             <p>Espresso with steamed milk and foam.</p>
           </div>
-          <!-- item 3 -->
           <div class="menu-item">
             <h3>Cold Brew</h3>
             <p class="price">$4.00</p>
             <p>Smooth, slow-steeped, served over ice.</p>
           </div>
-          <!-- item 4 -->
           <div class="menu-item">
             <h3>Croissant</h3>
             <p class="price">$3.00</p>
@@ -69,7 +61,6 @@
       </div>
     </section>
 
-    <!-- about section -->
     <section id="about" class="about-section">
       <div class="container about-flex">
         <div class="about-text">
@@ -78,13 +69,11 @@
           <p>Open every day from 7am to 6pm. Come say hi!</p>
         </div>
         <div class="about-image">
-          <!-- simple decorative emoji instead of image -->
           <span>☕🧡</span>
         </div>
       </div>
     </section>
 
-    <!-- contact / info section -->
     <section id="contact" class="contact-section">
       <div class="container">
         <h2>Find us</h2>
@@ -97,11 +86,12 @@
     </section>
   </main>
 
-  <!-- footer -->
   <footer>
     <div class="container">
       <p>&copy; 2025 The Daily Grind. Simple, honest coffee.</p>
     </div>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
